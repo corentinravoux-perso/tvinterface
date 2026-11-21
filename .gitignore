@@ -1,0 +1,10 @@
+# Google's ADB binaries (download from developer.android.com)
+platform-tools/
+# Android / Gradle build outputs and machine-local config
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+*.apk
+__pycache__/

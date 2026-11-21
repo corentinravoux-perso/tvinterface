@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calme</string>
+    <string name="home_guard_label">Calme : bouton Accueil</string>
+    <string name="home_guard_description">Ouvre Calme à la place de l\'accueil Amazon quand vous appuyez sur Accueil.</string>
+</resources>

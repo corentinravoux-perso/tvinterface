@@ -1,0 +1,407 @@
+[
+ {
+  "slug": "ciel_auvergne",
+  "place": "Ciel d'été en Auvergne",
+  "part": "night",
+  "season": "",
+  "artist": "Nicolas Torquet",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Night_sky_as_seen_from_Auvergne,_France,_2021-07-12_Canon_EOS_6D_Mark_II_(flickr_51320561610).jpg"
+ },
+ {
+  "slug": "valgaudemar",
+  "place": "Valgaudemar, Hautes-Alpes",
+  "part": "day",
+  "season": "",
+  "artist": "Berrucomons",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2909_vallon_moy_res.jpg"
+ },
+ {
+  "slug": "titicaca",
+  "place": "Lac Titicaca, Pérou",
+  "part": "dusk",
+  "season": "",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amanecer_en_el_lago_Titicaca,_Puno,_Per%C3%BA,_2015-08-01,_DD_01.JPG"
+ },
+ {
+  "slug": "bocaina",
+  "place": "Serra da Bocaina, Brésil",
+  "part": "dawn",
+  "season": "",
+  "artist": "Heris Luiz Cordeiro Rocha",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arauc%C3%A1rias_ao_fundo_Parque_Nacional_da_Serra_da_Bocaina_-_denoise.jpg"
+ },
+ {
+  "slug": "ushuaia",
+  "place": "Vallée Carbajal, Terre de Feu",
+  "part": "day",
+  "season": "",
+  "artist": "Godot13",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ARG-2016-Aerial-Tierra_del_Fuego_(Ushuaia)%E2%80%93Valle_Carbajal_01.jpg"
+ },
+ {
+  "slug": "trupchun",
+  "place": "Val Trupchun, Parc national suisse",
+  "part": "day",
+  "season": "",
+  "artist": "Agnes Monkelbaan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Pras%C3%BCras,_door_het_Val_Trupchun_naar_Alp_Purcher_18-09-2019._(actm.)_07.jpg"
+ },
+ {
+  "slug": "erlauf",
+  "place": "Vallée de l'Erlauf, Autriche",
+  "part": "dawn",
+  "season": "",
+  "artist": "Uoaei1",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blassenstein_Erlauftal_mit_Nebel_02_Panorama.JPG"
+ },
+ {
+  "slug": "rizieres",
+  "place": "Rizières à la mousson, Inde",
+  "part": "dusk",
+  "season": "",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorful_sky_with_pink_and_blue_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg"
+ },
+ {
+  "slug": "deadvlei",
+  "place": "Dead Vlei, Namibie",
+  "part": "day",
+  "season": "",
+  "artist": "Daniel Kraft",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dead_Vlei_Tree_central.jpg"
+ },
+ {
+  "slug": "mekong",
+  "place": "Le Mékong à Don Det, Laos",
+  "part": "dawn",
+  "season": "",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"
+ },
+ {
+  "slug": "louise",
+  "place": "Lac Louise, Canada",
+  "part": "day",
+  "season": "",
+  "artist": "Chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg"
+ },
+ {
+  "slug": "zhangjiajie",
+  "place": "Zhangjiajie, Chine",
+  "part": "day",
+  "season": "",
+  "artist": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+ },
+ {
+  "slug": "kotor",
+  "place": "Baie de Kotor, Monténégro",
+  "part": "day",
+  "season": "",
+  "artist": "User:Ggia",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg"
+ },
+ {
+  "slug": "synevyr",
+  "place": "Synevyr, Carpates ukrainiennes",
+  "part": "dawn",
+  "season": "",
+  "artist": "Rbrechko",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:21-224-5054_NNP_Synevyr_RB_18.jpg"
+ },
+ {
+  "slug": "alicudi",
+  "place": "Alicudi, îles Éoliennes",
+  "part": "day",
+  "season": "",
+  "artist": "Carsten Steger",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Alicudi_(view_from_the_south).jpg"
+ },
+ {
+  "slug": "lofoten",
+  "place": "Raftsundet, Lofoten, Norvège",
+  "part": "day",
+  "season": "",
+  "artist": "Ximonic (Simo Räsänen)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Afternoon_at_Tennfjorden,_Raftsundet,_Hinn%C3%B8ya,_Norway,_2015_September_(02).jpg"
+ },
+ {
+  "slug": "eilean_donan",
+  "place": "Eilean Donan, Écosse",
+  "part": "dawn",
+  "season": "",
+  "artist": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg"
+ },
+ {
+  "slug": "tummel",
+  "place": "Loch Tummel, Écosse",
+  "part": "dawn",
+  "season": "",
+  "artist": "Eric Kilby",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Foggy_Reflections_-_Loch_Tummel.jpg"
+ },
+ {
+  "slug": "gokyo",
+  "place": "Lac de Gokyo, Népal",
+  "part": "day",
+  "season": "",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gokyo_Ri_summit,_Gokyo_Lake,_Nepal,_Himalayas.jpg"
+ },
+ {
+  "slug": "cholatse",
+  "place": "Cholatse et Ama Dablam, Népal",
+  "part": "day",
+  "season": "",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg"
+ },
+ {
+  "slug": "montriond",
+  "place": "Lac de Montriond, Haute-Savoie",
+  "part": "day",
+  "season": "",
+  "artist": "Krzysztof Golik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Montriond_06.jpg"
+ },
+ {
+  "slug": "roy",
+  "place": "Lac de Roy, Haute-Savoie",
+  "part": "day",
+  "season": "",
+  "artist": "Krzysztof Golik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Roy_10.jpg"
+ },
+ {
+  "slug": "leman",
+  "place": "Lac Léman depuis Chillon",
+  "part": "dusk",
+  "season": "",
+  "artist": "Dmitry A. Mottl",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_from_Chillon_Castle.jpg"
+ },
+ {
+  "slug": "lesina",
+  "place": "Lac de Lesina, Pouilles",
+  "part": "dusk",
+  "season": "",
+  "artist": "Albus65",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Lesina_at_sunset.jpg"
+ },
+ {
+  "slug": "shkopeti",
+  "place": "Lac de Shkopet, Albanie",
+  "part": "day",
+  "season": "",
+  "artist": "Pudelek",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Shkopeti,_Albania.jpg"
+ },
+ {
+  "slug": "tahoe",
+  "place": "Lac Tahoe, Californie",
+  "part": "dusk",
+  "season": "",
+  "artist": "John D.",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg"
+ },
+ {
+  "slug": "tekapo",
+  "place": "Lac Tekapo, Nouvelle-Zélande",
+  "part": "day",
+  "season": "",
+  "artist": "Krzysztof Golik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Tekapo_01.jpg"
+ },
+ {
+  "slug": "vuoksa",
+  "place": "Lac Vuoksa, Carélie",
+  "part": "day",
+  "season": "",
+  "artist": "Dmitry A. Mottl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Vuoksa_1.jpg"
+ },
+ {
+  "slug": "bussaglia",
+  "place": "Plage de Bussaglia, Corse",
+  "part": "day",
+  "season": "",
+  "artist": "Myrabella",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bussaglia_plage_Serriera.jpg"
+ },
+ {
+  "slug": "point_reyes",
+  "place": "Point Reyes, Californie",
+  "part": "day",
+  "season": "",
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_panorama_1.jpg"
+ },
+ {
+  "slug": "havelock",
+  "place": "Île Havelock, Andaman",
+  "part": "day",
+  "season": "",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Sandy_lagoon,_Andaman_Islands.jpg"
+ },
+ {
+  "slug": "ourson",
+  "place": "Ourson brun, Slovénie",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_cub_14_months.jpg"
+ },
+ {
+  "slug": "oryx",
+  "place": "Oryx, Etosha, Namibie",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gemsbok_(Oryx_gazella)_male.jpg"
+ },
+ {
+  "slug": "guanaco",
+  "place": "Guanaco, Torres del Paine, Chili",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Guanaco_(Lama_guanicoe)_Leona_Amarga_3.jpg"
+ },
+ {
+  "slug": "baleine",
+  "place": "Baleine à bosse, Moorea",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Humpback_whale_(Megaptera_novaeangliae)_calf_Moorea_2.jpg"
+ },
+ {
+  "slug": "impala",
+  "place": "Impala, parc Kruger, Afrique du Sud",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Impala_(Aepyceros_melampus)_female_with_red-billed_oxpecker_Kruger.jpg"
+ },
+ {
+  "slug": "jaguar",
+  "place": "Jaguar, Pantanal, Brésil",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_2.JPG"
+ },
+ {
+  "slug": "lion",
+  "place": "Lion, parc de Chobe, Botswana",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"
+ },
+ {
+  "slug": "gorille",
+  "place": "Gorille des montagnes, Rwanda",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_3.jpg"
+ },
+ {
+  "slug": "renard",
+  "place": "Renard roux, Hautes Tatras, Slovaquie",
+  "part": "day",
+  "season": "",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_fox_(Vulpes_vulpes_crucigera)_Skalnate_Pleso_2.jpg"
+ },
+ {
+  "slug": "flamant",
+  "place": "Flamant rose, Camargue",
+  "part": "day",
+  "season": "",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Greater_flamingo_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "slug": "aigle",
+  "place": "Aigle royal, Pfyn-Finges, Suisse",
+  "part": "day",
+  "season": "",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:016_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "slug": "cygne",
+  "place": "Cygne au couchant, lac Léman",
+  "part": "dusk",
+  "season": "",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:092_Wild_Mute_swan_in_flight_at_Lake_Geneva_during_golden_hour_of_sunset_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "slug": "sterne",
+  "place": "Sterne arctique, Svalbard",
+  "part": "day",
+  "season": "",
+  "artist": "AWeith",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arctic_tern_(Sterna_paradisaea)_attacking,_Amsterdam_island,_Svalbard.jpg"
+ },
+ {
+  "slug": "grue",
+  "place": "Grue du Canada, Californie",
+  "part": "day",
+  "season": "",
+  "artist": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_in_flight-2618.jpg"
+ }
+]
