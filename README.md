@@ -19,6 +19,13 @@ cd launcher
 ./deploy.sh            # tests, release build, install on Pop + TV, TV guard on
 ```
 
+The app is signed with the debug key of the PC that builds it. Since 2026-12-24 the Pop has the one of the
+personal PC, the TV still that of the laptop: Android refuses an update signed by the other, the app must then be
+uninstalled first (and set as home again).
+
+Jellyfin (films and series of the NAS, `http://192.168.1.105:8096`) was installed on the Pop from the APK of its GitHub
+releases, since the Play Store there has no account: updates are made by hand.
+
 Screen: a photograph (nature, travel, wildlife; 45 Wikimedia Commons featured-quality pictures) chosen
 for the light of the hour, changing every 3 min with a 6 s fade and a slow
 drift; the apps as a list on the left with their own icons (taken from the

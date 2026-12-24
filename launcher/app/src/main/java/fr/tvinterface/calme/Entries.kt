@@ -24,6 +24,8 @@ val ENTRIES = listOf(
     Entry("TF1+", Target.App(listOf("fr.tf1.mytf1.free", "fr.tf1.mytf1"), Regex("(?i)^tf1"))),
     Entry("M6+", Target.App(listOf("fr.m6.m6replay.free", "fr.m6.m6replay"), Regex("(?i)^m6"))),
     Entry("YouTube", Target.App(listOf("com.google.android.youtube.tv"), Regex("(?i)^youtube$"))),
+    // The films and series of the NAS.
+    Entry("Jellyfin", Target.App(listOf("org.jellyfin.androidtv"), Regex("(?i)^jellyfin"))),
     Entry("VLC", Target.App(listOf("org.videolan.vlc"), Regex("(?i)^vlc"))),
 )
 
