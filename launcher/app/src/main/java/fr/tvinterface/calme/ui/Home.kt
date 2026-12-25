@@ -6,6 +6,7 @@ import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.LinearOutSlowInEasing
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -64,6 +65,7 @@ import fr.tvinterface.calme.InstalledApp
 import fr.tvinterface.calme.PHOTO_MINUTES
 import fr.tvinterface.calme.Photo
 import fr.tvinterface.calme.appIcon
+import fr.tvinterface.calme.jellyfinReady
 import fr.tvinterface.calme.SETTINGS_ENTRY
 import fr.tvinterface.calme.SOURCES_ENTRY
 import fr.tvinterface.calme.TvRemote
@@ -71,6 +73,7 @@ import fr.tvinterface.calme.TvSource
 import fr.tvinterface.calme.Target
 import fr.tvinterface.calme.photoAt
 import fr.tvinterface.calme.resolve
+import fr.tvinterface.calme.wakeJellyfin
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 import java.util.Locale
@@ -80,6 +83,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private const val IDLE_MS = 120_000L
+private const val WAKE_USUAL_MS = 70_000
+private const val WAKE_REST_MS = 170_000
 private val CLOCK = DateTimeFormatter.ofPattern("HH:mm", Locale.FRENCH)
 private val DATE = DateTimeFormatter.ofPattern("EEEE d MMMM", Locale.FRENCH)
 
@@ -244,11 +249,12 @@ private fun Shade(modifier: Modifier) {
 /** One line of the list on the left. Lines after [MenuList]'s `smallFrom` are set small, after a gap. */
 private class MenuLine(val label: String, val note: String?, val icon: ImageBitmap? = null, val action: () -> Unit)
 
-/** What the list on the left shows: the apps, the TV's inputs, or how to cast. */
+/** What the list on the left shows: the apps, the TV's inputs, how to cast, or the NAS starting. */
 private sealed interface Panel {
     data object Apps : Panel
     data class Sources(val status: String?, val sources: List<TvSource>) : Panel
     data object Cast : Panel
+    data class Waking(val entry: Entry) : Panel
 }
 
 @Composable
@@ -280,6 +286,10 @@ private fun Menu(
         }
     }
 
+    fun openOnNas(entry: Entry) {
+        scope.launch { if (jellyfinReady()) onOpen(entry) else panel = Panel.Waking(entry) }
+    }
+
     when (val p = panel) {
         Panel.Apps -> {
             val entries = ENTRIES + SOURCES_ENTRY + SETTINGS_ENTRY
@@ -288,7 +298,11 @@ private fun Menu(
                 lines = entries.map { entry ->
                     val missing = entry.target is Target.App && resolve(entry.target, installed) == null
                     MenuLine(entry.label, if (missing) "à installer" else null, icons[entry]) {
-                        if (entry.target == Target.Sources) showSources() else onOpen(entry)
+                        when {
+                            entry.target == Target.Sources -> showSources()
+                            entry.onNas && !missing -> openOnNas(entry)
+                            else -> onOpen(entry)
+                        }
                     }
                 },
                 smallFrom = ENTRIES.size,
@@ -340,6 +354,71 @@ private fun Menu(
                 modifier = Modifier,
             )
         }
+        is Panel.Waking -> Waking(p.entry, resumes, onOpen, onBack = { panel = Panel.Apps }, modifier)
+    }
+}
+
+/**
+ * The NAS was off: switches it on, then opens [entry] by itself. Leaving this
+ * panel stops the wait, so nothing opens over what is watched next.
+ */
+@Composable
+private fun Waking(entry: Entry, resumes: Int, onOpen: (Entry) -> Unit, onBack: () -> Unit, modifier: Modifier) {
+    var attempt by remember { mutableIntStateOf(1) }
+    var failed by remember { mutableStateOf(false) }
+    val progress = remember { Animatable(0f) }
+    LaunchedEffect(attempt) {
+        failed = false
+        progress.snapTo(0f)
+        // Quick for the usual minute, then slower and slower: it never claims to be done.
+        launch {
+            progress.animateTo(0.85f, tween(WAKE_USUAL_MS, easing = LinearEasing))
+            progress.animateTo(1f, tween(WAKE_REST_MS, easing = LinearOutSlowInEasing))
+        }
+        if (wakeJellyfin()) onOpen(entry) else failed = true
+    }
+
+    Column(modifier) {
+        Column(Modifier.padding(start = 30.dp, bottom = 22.dp).width(400.dp)) {
+            BasicText(if (failed) "Le NAS ne répond pas" else "Le NAS démarre", style = Type.Entry)
+            BasicText(
+                if (failed) {
+                    "Vérifiez qu'il est branché, ou appuyez sur son bouton."
+                } else {
+                    "${entry.label} s'ouvrira tout seul, dans une minute environ."
+                },
+                style = Type.Date,
+                modifier = Modifier.padding(top = 12.dp),
+            )
+            if (!failed) {
+                Box(
+                    Modifier
+                        .padding(top = 24.dp)
+                        .width(280.dp)
+                        .height(2.dp)
+                        .background(Palette.Paper.copy(alpha = 0.22f), RoundedCornerShape(1.dp)),
+                ) {
+                    Box(
+                        Modifier
+                            .fillMaxHeight()
+                            .fillMaxWidth(progress.value)
+                            .background(Palette.Lichen, RoundedCornerShape(1.dp)),
+                    )
+                }
+            }
+        }
+        MenuList(
+            key = "waking:$failed",
+            lines = if (failed) {
+                listOf(MenuLine("Réessayer", null) { attempt++ }, MenuLine("Retour", null, action = onBack))
+            } else {
+                listOf(MenuLine("Annuler", null, action = onBack))
+            },
+            smallFrom = 0,
+            resumes = resumes,
+            onBack = onBack,
+            modifier = Modifier,
+        )
     }
 }
 

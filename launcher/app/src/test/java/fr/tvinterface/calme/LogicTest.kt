@@ -93,3 +93,13 @@ class ResolveTest {
         assertNull(resolve(app("VLC"), installed))
     }
 }
+
+class NasTest {
+    @Test
+    fun wakeSignalIsSixFfThenTheAddressSixteenTimes() {
+        val p = wakePacket("6c:1f:f7:ab:5a:c1").map { it.toInt() and 0xff }
+        assertEquals(102, p.size)
+        assertTrue(p.take(6).all { it == 0xff })
+        assertTrue(p.drop(6).chunked(6).all { it == listOf(0x6c, 0x1f, 0xf7, 0xab, 0x5a, 0xc1) })
+    }
+}

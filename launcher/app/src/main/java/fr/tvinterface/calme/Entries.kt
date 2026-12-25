@@ -11,7 +11,8 @@ sealed interface Target {
     data object Sources : Target
 }
 
-data class Entry(val label: String, val target: Target)
+/** [onNas]: the app reads from the NAS, which is switched on first if it is off. */
+data class Entry(val label: String, val target: Target, val onNas: Boolean = false)
 
 /** An app the TV can launch: package name and the label it shows. */
 data class InstalledApp(val packageName: String, val label: String)
@@ -25,7 +26,7 @@ val ENTRIES = listOf(
     Entry("M6+", Target.App(listOf("fr.m6.m6replay.free", "fr.m6.m6replay"), Regex("(?i)^m6"))),
     Entry("YouTube", Target.App(listOf("com.google.android.youtube.tv"), Regex("(?i)^youtube$"))),
     // The films and series of the NAS.
-    Entry("Jellyfin", Target.App(listOf("org.jellyfin.androidtv"), Regex("(?i)^jellyfin"))),
+    Entry("Jellyfin", Target.App(listOf("org.jellyfin.androidtv"), Regex("(?i)^jellyfin")), onNas = true),
     Entry("VLC", Target.App(listOf("org.videolan.vlc"), Regex("(?i)^vlc"))),
 )
 

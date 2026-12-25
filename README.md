@@ -26,6 +26,9 @@ uninstalled first (and set as home again).
 Jellyfin (films and series of the NAS, `http://192.168.1.105:8096`) was installed on the Pop from the APK of its GitHub
 releases, since the Play Store there has no account: updates are made by hand.
 
+If the NAS is off, choosing Jellyfin switches it on (Wake on LAN, `Nas.kt`), shows "Le NAS démarre" for about a
+minute, then opens Jellyfin. Its address and that of its network card are fixed in `Nas.kt`.
+
 Screen: a photograph (nature, travel, wildlife; 45 Wikimedia Commons featured-quality pictures) chosen
 for the light of the hour, changing every 3 min with a 6 s fade and a slow
 drift; the apps as a list on the left with their own icons (taken from the
