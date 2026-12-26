@@ -86,6 +86,26 @@ Guard off: `$ADB -s 192.168.1.165:5555 shell settings put secure enabled_accessi
 Fonts: Fraunces and Karla, SIL Open Font License, from `google/fonts`.
 Projectivy Launcher was tried first and removed (2026-10-31).
 
+## Disabled packages on the Freebox Pop
+
+Turned off on 2026-12-26 with `$ADB -s 192.168.1.155:5555 shell pm disable-user --user 0 <package>`;
+turn one back on with `pm enable <package>`. Android saves the change about
+10 s later: do not restart the Pop right after.
+
+| Package | Role |
+|---|---|
+| `com.google.android.tvrecommendations` | suggestions and ads of the stock home; at each wake-up it made `fbxupdater` open Free TV over Calme |
+| `fr.freebox.fbxstats` | Free's usage and power statistics |
+| `com.google.android.partnersetup` | Google partner tracking |
+| `com.google.android.feedback`, `com.google.android.tv.bugreportsender` | crash and bug reports |
+| `com.google.android.katniss` | Google voice assistant and search (microphone button) |
+| `com.nes.dvb.playtest` | factory test, always running |
+| `com.google.android.play.games`, `com.google.android.videos` | Google games and films (no Google account on the Pop) |
+| `com.apple.atve.androidtv.appletv`, `com.disney.disneyplus`, `com.canal.android.canal`, `com.cbs.ca`, `com.wbd.stream`, `com.nextinteractive.rmcbfmplay.tv.free`, `fr.francetv.pluzz`, `fr.francetv.zouzous`, `com.google.android.youtube.tvkids`, `fr.free.aktu` | Apple TV, Disney+, Canal+, Paramount+, HBO Max, RMC/BFM, France TV, Okoo, YouTube Kids, Free's news: not in Calme's list |
+
+Keep `fr.freebox.fbx8lc.fbxupdater` on: it installs the system updates.
+Window and transition animations are at 0.5 (`settings put global window_animation_scale`, `transition_animation_scale`; default 1.0).
+
 ## Disabled Amazon packages
 
 Turn one back on with `$ADB shell pm enable <package>`.
